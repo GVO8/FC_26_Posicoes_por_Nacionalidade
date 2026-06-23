@@ -66,6 +66,7 @@ Os resultados indicam que:
 - O Brasil possui uma das maiores quantidades de meio-campistas entre todas as nacionalidades analisadas.
 - Também apresenta números elevados de laterais direitos e esquerdos atuando nas principais ligas.
 - Portanto, a percepção de escassez nessas posições não parece estar relacionada à quantidade de jogadores disponíveis.
+- O Brasil possúi 16 pontas de 77 atacantes. Números um pouco mais altos que outras nacionalidades, como a Argentina e parecidos com a França e Noruega. Mas tem bem mais outras posições no total que pontas, o que nega a teoria de que o Brasil teria muito mais pontas que atacantes.
 
 ### Caso da Itália
 
