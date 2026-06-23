@@ -74,6 +74,13 @@ A análise revelou um número surpreendentemente baixo de jogadores italianos na
 
 Após investigação, verificou-se que o dado reflete uma realidade observada no futebol italiano atual: grande presença de atletas estrangeiros em seus clubes, reduzindo o número de italianos atuando regularmente em alto nível.
 
+### Gráficos Construídos
+
+<img width="988" height="693" alt="image" src="https://github.com/user-attachments/assets/2337a04f-3755-4715-b629-b7ecadcbcefa" />
+<img width="984" height="688" alt="image" src="https://github.com/user-attachments/assets/c2003a03-7241-465d-81a3-ffbe71892620" />
+<img width="978" height="688" alt="image" src="https://github.com/user-attachments/assets/c8f32b8c-780a-41cc-a622-9c037d861d2d" />
+<img width="990" height="693" alt="image" src="https://github.com/user-attachments/assets/2b93f4f2-3cd1-4fa9-9bf8-9f48ae755fec" />
+
 ### Conclusões
 
 Os resultados sugerem que a hipótese inicial não se sustenta:
